@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Raj Gupta — developer building practical web applications and tools.">
+  <title>Raj Gupta — Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="#home" aria-label="Raj Gupta home"><span class="brand-mark">R.</span><span>RAJ GUPTA</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme">◐</button>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> DEVELOPER · BUILDER · LEARNER</p>
+        <h1>Turning ideas<br>into <span class="gradient-text">useful things.</span></h1>
+        <p class="hero-lead">Hey, I'm Raj. I build web projects, explore backend systems, and enjoy turning practical problems into working software.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-quiet" href="https://github.com/rajking0211-rgb" target="_blank" rel="noreferrer">GitHub profile ↗</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Decorative developer illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="core-card"><span class="core-tag">CURRENT MODE</span><div class="code-symbol">&lt;/&gt;</div><strong>Build. Learn.<br>Improve.</strong><span class="core-foot">ONE PROJECT AT A TIME</span></div>
+        <span class="float-chip chip-html">HTML</span><span class="float-chip chip-js">JS</span><span class="float-chip chip-py">PY</span>
+      </div>
+      <div class="hero-index"><span>01 / INTRODUCTION</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="section wrap" id="about">
+      <div class="section-heading"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious by nature.<br><span class="muted">Practical by choice.</span></h2></div>
+      <div class="about-content"><p>I enjoy working across the web stack—from shaping clean interfaces with HTML, CSS and JavaScript to building backend functionality with Python, PHP and databases.</p><p>My focus is on learning by building: making projects work, understanding how the pieces fit together, and improving them step by step.</p><div class="about-note"><span class="note-mark">✳</span><span>Currently exploring and building personal web projects.</span></div></div>
+    </section>
+
+    <section class="section wrap" id="skills">
+      <div class="section-heading"><p class="eyebrow">TOOLS I WORK WITH</p><h2>My <span class="muted">toolkit.</span></h2></div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-number">01</span><div class="skill-icon">⌘</div><h3>Frontend</h3><p>Building responsive interfaces and interactive web experiences.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+        <article class="skill-card"><span class="skill-number">02</span><div class="skill-icon">⟨/⟩</div><h3>Backend</h3><p>Creating application logic, APIs and server-side functionality.</p><div class="tags"><span>Python</span><span>PHP</span></div></article>
+        <article class="skill-card"><span class="skill-number">03</span><div class="skill-icon">▤</div><h3>Databases</h3><p>Working with data storage and application databases.</p><div class="tags"><span>MySQL</span><span>MongoDB</span></div></article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="projects">
+      <div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2>Things I'm <span class="muted">building.</span></h2></div>
+      <div class="projects-grid">
+        <article class="project-card project-featured"><div class="project-top"><span class="project-type">01 / WEB PLATFORM</span><span class="project-state">IN DEVELOPMENT</span></div><div class="project-art domain-art"><span class="art-orbit"></span><span class="art-word">domain<span>hub</span></span><span class="art-caption">DOMAINS · DNS · CONTROL</span></div><div class="project-info"><h3>DomainHub</h3><p>A personal project focused on bringing free-domain discovery, registration workflows and domain management together.</p><span class="project-stack">HTML · CSS · JavaScript · Python</span></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-type">02 / INFRASTRUCTURE</span><span class="project-state">IN DEVELOPMENT</span></div><div class="project-art server-art"><div class="server-rack"><i></i><i></i><i></i></div><span class="server-glow"></span></div><div class="project-info"><h3>ServerNest Cloud</h3><p>A self-managed hosting platform project focused on running and managing web applications on cloud infrastructure.</p><span class="project-stack">Python · Web technologies · Linux</span></div></article>
+      </div>
+      <p class="project-disclaimer">These projects are works in progress. More details will be added as they become ready to share.</p>
+    </section>
+
+    <section class="contact wrap" id="contact"><p class="eyebrow">LET'S CONNECT</p><h2>Have an idea?<br><span class="gradient-text">Let's build something.</span></h2><p>Find me on GitHub to follow my projects and experiments.</p><a class="button button-primary" href="https://github.com/rajking0211-rgb" target="_blank" rel="noreferrer">Visit my GitHub ↗</a></section>
+  </main>
+
+  <footer class="footer wrap"><a class="brand" href="#home"><span class="brand-mark">R.</span><span>RAJ GUPTA</span></a><span>Designed & built with curiosity.</span><span>© <span id="year"></span> RAJ GUPTA</span></footer>
+</body>
+</html>
